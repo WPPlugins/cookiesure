@@ -1,0 +1,58 @@
+/* Cookie declaration: inherits the theme's fonts and colours. */
+.cookiesure-declaration table {
+	width: 100%;
+	margin: 0 0 1.5em;
+	border-collapse: collapse;
+	font-size: 0.95em;
+}
+
+.cookiesure-declaration th,
+.cookiesure-declaration td {
+	padding: 0.6em 0.75em;
+	border: 1px solid rgba(127, 127, 127, 0.3);
+	text-align: left;
+	vertical-align: top;
+}
+
+.cookiesure-declaration code {
+	font-size: 0.9em;
+	white-space: nowrap;
+}
+
+.cookiesure-declaration-date {
+	font-size: 0.9em;
+	opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+	.cookiesure-declaration table,
+	.cookiesure-declaration tbody,
+	.cookiesure-declaration tr,
+	.cookiesure-declaration td {
+		display: block;
+	}
+
+	.cookiesure-declaration thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+	}
+
+	.cookiesure-declaration tr {
+		margin-bottom: 0.75em;
+		border: 1px solid rgba(127, 127, 127, 0.3);
+	}
+
+	.cookiesure-declaration td {
+		border: 0;
+	}
+
+	.cookiesure-declaration td::before {
+		content: attr(data-label);
+		display: block;
+		font-size: 0.85em;
+		font-weight: 700;
+	}
+}

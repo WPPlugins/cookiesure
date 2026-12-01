@@ -1,0 +1,10 @@
+/* CookieSure dashboard widget (WordPress Dashboard screen only). */
+#cookiesure_dashboard .cs-dw { display: flex; flex-direction: column; gap: 12px; }
+#cookiesure_dashboard .cs-dw-nums { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#cookiesure_dashboard .cs-dw-nums div { padding: 12px; border-radius: 8px; background: #f6f7f7; }
+#cookiesure_dashboard .cs-dw-nums strong { display: block; font-size: 24px; line-height: 1.2; }
+#cookiesure_dashboard .cs-dw-bars { display: flex; align-items: flex-end; gap: 4px; height: 40px; }
+#cookiesure_dashboard .cs-dw-bars span { flex: 1; min-height: 2px; border-radius: 3px 3px 0 0; background: #3557e8; }
+#cookiesure_dashboard .cs-dw-health { margin: 0; padding: 10px 12px; border-radius: 8px; }
+#cookiesure_dashboard .cs-dw-ok { color: #187a4e; background: #e4f3eb; }
+#cookiesure_dashboard .cs-dw-warn { color: #8a4100; background: #fef5ea; }

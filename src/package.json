@@ -1,0 +1,16 @@
+{
+  "name": "cookiesure-admin",
+  "private": true,
+  "description": "Source of the CookieSure admin app. Only the compiled output in cookiesure/assets/admin ships.",
+  "scripts": {
+    "build": "wp-scripts build admin-src/index.js --output-path=cookiesure/assets/admin --no-devtool && node tools/postbuild.js",
+    "start": "wp-scripts start admin-src/index.js --output-path=cookiesure/assets/admin",
+    "test": "php cookiesure/test/run-tests.php",
+    "build:pro": "wp-scripts build pro-src/index.js --output-path=cookiesure-pro/assets/admin --no-devtool && node tools/postbuild-pro.js",
+    "test:pro": "php cookiesure-pro/test/run-tests.php"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^30.0.0",
+    "flag-icons": "^7.2.3"
+  }
+}

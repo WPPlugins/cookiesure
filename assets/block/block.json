@@ -1,0 +1,13 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "cookiesure/declaration",
+	"title": "Cookie declaration",
+	"category": "widgets",
+	"icon": "shield",
+	"description": "The cookies and services on this site, from the last CookieSure scan. Updates itself.",
+	"keywords": [ "cookie", "privacy", "gdpr" ],
+	"textdomain": "cookiesure",
+	"supports": { "html": false, "align": [ "wide" ] },
+	"editorScript": "cookiesure-declaration-block"
+}
