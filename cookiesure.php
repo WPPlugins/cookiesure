@@ -3,7 +3,7 @@
  * Plugin Name:       CookieSure
  * Plugin URI:        https://cookiesure.com/cookie-consent-features/
  * Description:       Fewer cookies, lighter banner. Scans your site, hosts Google Fonts locally, makes embeds click-to-load, counts visitors without cookies and shows a cookie banner only when you need one.
- * Version:           1.0.4
+ * Version:           1.0.5
  * Requires at least: 6.9
  * Requires PHP:      7.4
  * Author:            CookieSure
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'COOKIESURE_VERSION', '1.0.4' );
+define( 'COOKIESURE_VERSION', '1.0.5' );
 define( 'COOKIESURE_FILE', __FILE__ );
 define( 'COOKIESURE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'COOKIESURE_URL', plugin_dir_url( __FILE__ ) );

@@ -79,8 +79,9 @@ final class Fetcher {
 		// CookieSure's own config lists tracker hosts to block; reading it as page code would "find" all of them.
 		$html = (string) preg_replace( '~<script\b[^>]*\bid\s*=\s*["\']cookiesure-[^"\']*["\'][^>]*>.*?</script>~is', '', $html );
 
+		// Trackers the banner holds (data-cookiesure-src) count: they load after consent, so the scan and the declaration need them.
 		$found = array();
-		if ( preg_match_all( '~<(?:script|iframe|img|source|embed|video|audio)\b[^>]*?\s(?:data-)?src\s*=\s*["\']([^"\']+)["\']~i', $html, $m ) ) {
+		if ( preg_match_all( '~<(?:script|iframe|img|source|embed|video|audio)\b[^>]*?\s(?:data-(?:cookiesure-)?)?src\s*=\s*["\']([^"\']+)["\']~i', $html, $m ) ) {
 			$found = $m[1];
 		}
 		if ( preg_match_all( '~@import\s+(?:url\()?\s*["\']?([^"\')\s;]+)~i', $html, $m ) ) {

@@ -4,7 +4,7 @@ Tags: cookie banner, gdpr, google fonts, privacy, cookie consent
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,7 +28,7 @@ CookieSure scans your site, fixes the common privacy problems for you and tells 
 
 **Cookie declaration.** A block and the [cookiesure_declaration] shortcode, built from your last scan.
 
-Every banner text can be changed in the customizer. Translations come from translate.wordpress.org.
+The banner title, message and button texts can be changed in the customizer. Translations come from translate.wordpress.org.
 
 == External services ==
 
@@ -86,6 +86,9 @@ Run the scan. If nothing on your site needs consent after the fixes, CookieSure 
 No plugin can promise that. CookieSure removes common problems and gives you the tools; please check your own situation.
 
 == Changelog ==
+
+= 1.0.5 =
+* Scan: trackers the banner holds until consent (scripts with an address, pixels and frames) are found again by the server part of the scan, so the verdict and the cookie declaration stay complete while the banner is on.
 
 = 1.0.4 =
 * The banner now also holds tracking pixels and frames (for example the Meta Pixel image and the Tag Manager frame) until the visitor agrees, not only scripts.
